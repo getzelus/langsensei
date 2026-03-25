@@ -1,7 +1,6 @@
 {
-  "name": "anihon",
+  "name": "langsensei",
   "version": "0.1.0",
-  "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,9 +8,20 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@huggingface/transformers": "^4.0.0-next.8",
+    "google-translate-api-x": "^10.7.2",
+    "kuroshiro": "^1.2.0",
+    "kuroshiro-analyzer-kuromoji": "^1.1.0",
+    "lucide-react": "^0.577.0",
     "next": "16.1.6",
     "react": "19.2.3",
-    "react-dom": "19.2.3"
+    "react-dom": "19.2.3",
+    "react-youtube": "^10.1.0",
+    "srt-parser-2": "^1.2.3",
+    "youtube-caption-extractor": "^1.9.1",
+    "youtube-captions-scraper": "^2.0.3",
+    "youtube-dl-exec": "^3.1.3",
+    "youtube-transcript": "^1.2.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
